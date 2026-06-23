@@ -1,0 +1,51 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains bare-minimum workspace workspace settings
+.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will automatically add this to its gitignore in its next versions
+# see https://code.google.com/p/android/issues/detail?id=116774
+projectFilesBackup/
+
+# Gradle
+.gradle/
+/android/.gradle/
+/android/build/
+/android/local.properties
+
+# iOS
+/ios/.symlinks/
+/ios/Pods/
+/ios/Runner.xcworkspace/xcuserdata/

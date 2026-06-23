@@ -1,0 +1,51 @@
+class AppLocalizations {
+  final String locale;
+  AppLocalizations(this.locale);
+
+  static final Map<String, Map<String, String>> _t = {
+    'app_name': {'en': 'PartScan', 'fr': 'PartScan', 'ar': 'PartScan'},
+    'app_subtitle': {'en': 'AI Vehicle Part Identifier', 'fr': 'Identificateur de pièces auto IA', 'ar': 'مُعرّف قطع غيار السيارات بالذكاء الاصطناعي'},
+    'scan': {'en': 'Scan', 'fr': 'Scanner', 'ar': 'مسح'},
+    'history': {'en': 'History', 'fr': 'Historique', 'ar': 'السجل'},
+    'settings': {'en': 'Settings', 'fr': 'Paramètres', 'ar': 'الإعدادات'},
+    'take_photo': {'en': 'Take Photo', 'fr': 'Prendre une photo', 'ar': 'التقاط صورة'},
+    'gallery': {'en': 'Gallery', 'fr': 'Galerie', 'ar': 'المعرض'},
+    'point_camera': {'en': 'Point camera at a vehicle part', 'fr': 'Dirigez la caméra vers une pièce auto', 'ar': 'وجّه الكاميرا نحو قطعة غيار'},
+    'or_pick_gallery': {'en': 'or pick from gallery', 'fr': 'ou choisir depuis la galerie', 'ar': 'أو اختر من المعرض'},
+    'result': {'en': 'Result', 'fr': 'Résultat', 'ar': 'النتيجة'},
+    'identifying': {'en': 'Identifying part...', 'fr': 'Identification...', 'ar': 'جارٍ التعرّف...'},
+    'confidence': {'en': 'Confidence', 'fr': 'Confiance', 'ar': 'الثقة'},
+    'high': {'en': 'High', 'fr': 'Élevée', 'ar': 'عالية'},
+    'medium': {'en': 'Medium', 'fr': 'Moyenne', 'ar': 'متوسطة'},
+    'low': {'en': 'Low', 'fr': 'Faible', 'ar': 'منخفضة'},
+    'function': {'en': 'Function', 'fr': 'Fonction', 'ar': 'الوظيفة'},
+    'fits_vehicles': {'en': 'Fits Vehicles', 'fr': 'Véhicules compatibles', 'ar': 'السيارات المتوافقة'},
+    'lifespan': {'en': 'Estimated Lifespan', 'fr': 'Durée de vie estimée', 'ar': 'العمر الافتراضي'},
+    'price_range': {'en': 'Price Range (DZD)', 'fr': 'Fourchette de prix (DZD)', 'ar': 'نطاق السعر (دج)'},
+    'save_to_history': {'en': 'Save to History', 'fr': 'Sauvegarder', 'ar': 'حفظ في السجل'},
+    'saved': {'en': 'Saved!', 'fr': 'Sauvegardé !', 'ar': 'تم الحفظ!'},
+    'scan_again': {'en': 'Scan Again', 'fr': 'Scanner à nouveau', 'ar': 'مسح آخر'},
+    'no_history': {'en': 'No scans yet', 'fr': 'Aucun scan', 'ar': 'لا توجد عمليات مسح'},
+    'no_history_sub': {'en': 'Start scanning vehicle parts!', 'fr': 'Commencez à scanner des pièces !', 'ar': 'ابدأ بمسح قطع الغيار!'},
+    'delete': {'en': 'Delete', 'fr': 'Supprimer', 'ar': 'حذف'},
+    'clear_all': {'en': 'Clear All', 'fr': 'Tout effacer', 'ar': 'مسح الكل'},
+    'clear_confirm': {'en': 'Delete all scan history?', 'fr': 'Supprimer tout l\'historique ?', 'ar': 'حذف كل السجل؟'},
+    'cancel': {'en': 'Cancel', 'fr': 'Annuler', 'ar': 'إلغاء'},
+    'confirm': {'en': 'Confirm', 'fr': 'Confirmer', 'ar': 'تأكيد'},
+    'language': {'en': 'Language', 'fr': 'Langue', 'ar': 'اللغة'},
+    'dark_mode': {'en': 'Dark Mode', 'fr': 'Mode sombre', 'ar': 'الوضع الداكن'},
+    'about': {'en': 'About', 'fr': 'À propos', 'ar': 'حول'},
+    'version': {'en': 'Version 1.0.0', 'fr': 'Version 1.0.0', 'ar': 'الإصدار 1.0.0'},
+    'about_desc': {'en': 'PartScan uses AI to identify vehicle parts. Built for Algeria.', 'fr': 'PartScan utilise l\'IA pour identifier les pièces auto. Conçu pour l\'Algérie.', 'ar': 'PartScan يستخدم الذكاء الاصطناعي للتعرّف على قطع الغيار. مصمم للجزائر.'},
+    'arabic': {'en': 'Arabic', 'fr': 'Arabe', 'ar': 'العربية'},
+    'french': {'en': 'French', 'fr': 'Français', 'ar': 'الفرنسية'},
+    'english': {'en': 'English', 'fr': 'Anglais', 'ar': 'الإنجليزية'},
+    'error': {'en': 'Error', 'fr': 'Erreur', 'ar': 'خطأ'},
+    'no_internet': {'en': 'Check your internet', 'fr': 'Vérifiez votre connexion', 'ar': 'تحقق من الانترنت'},
+    'api_key_missing': {'en': 'API key not set', 'fr': 'Clé API non configurée', 'ar': 'مفتاح API غير مُعدّ'},
+    'try_again': {'en': 'Try Again', 'fr': 'Réessayer', 'ar': 'أعد المحاولة'},
+    'identification_failed': {'en': 'Could not identify the part', 'fr': 'Impossible d\'identifier la pièce', 'ar': 'تعذّر التعرّف على القطعة'},
+  };
+
+  String get(String key) => _t[key]?[locale] ?? _t[key]?['en'] ?? key;
+}
