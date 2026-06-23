@@ -3,7 +3,9 @@ import 'dart:io';
 import 'package:google_generative_ai/google_generative_ai.dart';
 
 class GeminiService {
-  static const String _apiKey = 'YOUR_API_KEY'; // ← Replace with your Gemini API key
+  // Set your API key here locally. Do NOT commit this to git.
+  // Get your free key at: https://aistudio.google.com/apikey
+  static const String _apiKey = String.fromEnvironment('GEMINI_KEY', defaultValue: '');
 
   late final GenerativeModel _model;
 
